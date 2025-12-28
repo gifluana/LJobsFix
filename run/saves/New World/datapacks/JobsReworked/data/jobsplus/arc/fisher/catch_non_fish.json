@@ -1,0 +1,27 @@
+{
+  "holder": {
+    "type": "jobsplus:job",
+    "id": "jobsplus:fisher"
+  },
+  "type": "arc:on_fished_up_item",
+  "rewards": [
+    {
+      "type": "jobsplus:job_exp",
+      "min": 10,
+      "max": 20
+    }
+  ],
+  "conditions": [
+    {
+      "type": "arc:not",
+      "conditions": [
+        {
+          "type": "arc:items",
+          "items": [
+            "#minecraft:fishes"
+          ]
+        }
+      ]
+    }
+  ]
+}

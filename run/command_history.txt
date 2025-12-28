@@ -1,0 +1,11 @@
+/job set coins Dev 200
+/job set level Dev jobsplus:fisherman 100
+/enchant Dev minecraft:lure 10
+/enchant Dev minecraft:lure 3
+/enchant Dev minecraft:luck_of_the_sea 10
+/enchant Dev minecraft:luck_of_the_sea 3
+/time set 6000
+/gamerule doDaylightCycle false
+/job set level Dev jobsplus:fisherman 100
+/job set level Dev jobsplus:fisher 100
+/job set coins Dev 200

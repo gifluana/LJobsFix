@@ -1,0 +1,14 @@
+{
+  "holder": {
+    "type": "jobsplus:powerup",
+    "id": "jobsplus:fisher/double_loot_iii"
+  },
+  "type": "ljobsfix:on_fished_loot",
+  "rewards": [
+    {
+      "type": "ljobsfix:double_fishing_loot",
+      "chance": 100,
+      "multiplier": 2
+    }
+  ]
+}

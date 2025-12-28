@@ -1,0 +1,12 @@
+{
+  "job": "jobsplus:fisher",
+  "parent": "jobsplus:fisher/double_loot_i",
+  "name": "Grappling Hook II",
+  "description": "Turns your fishing rod into a grappling hook that can be used to pull you to a location.",
+  "icon": {
+    "id": "minecraft:fishing_rod",
+    "count": 2
+  },
+  "price": 5,
+  "required_level": 50
+}
